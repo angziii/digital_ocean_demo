@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Data files (large binary, auto-generated)
+backend/data/raw/*.nc
+backend/data/processed/*.nc
+backend/data/processed/*.npy
+backend/data/processed/*.npz
+
+# Environment variables (含 Cesium Ion token，不可提交)
+frontend/.env
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
